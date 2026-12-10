@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/spjimr-mumbai-resume-template?ref=github)
 
-![SPJIMR Mumbai Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25966-0e01-7562-b801-4e891530d22e/1796801365135.webp)
+![SPJIMR Mumbai Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25966-0e01-7562-b801-4e891530d22e/1796801365135.webp)
 
 [Download the sample PDF](spjimr-mumbai-resume-template.pdf)
 
